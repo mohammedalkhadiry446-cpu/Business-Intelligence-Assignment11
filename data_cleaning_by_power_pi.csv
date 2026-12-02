@@ -1,0 +1,103 @@
+﻿Category,Customer_Name,ID,Order_ID,Payment_Method,Price,Product,Quantity,Status,Total,Order_Date
+Books,Customer_103,103,ORD-57811,PayPal,233.92,Science,5,Processing,1169.6,2025-03-19 00:00:00
+Books,Customer_104,104,ORD-93614,Cash on Delivery,552.51,Biography,1,Processing,552.51,2025-10-20 00:00:00
+Books,Customer_107,107,ORD-89122,PayPal,587.68,Biography,5,Returned,2938.4,2025-01-03 00:00:00
+Books,Customer_108,108,ORD-64400,Cash on Delivery,600.29,Science,1,Processing,600.29,2025-10-23 00:00:00
+Books,Customer_111,111,ORD-72349,Credit Card,865.77,Comics,2,Returned,1731.54,2025-10-22 00:00:00
+Books,Customer_113,113,ORD-23994,Credit Card,411.81,Fiction,1,Processing,411.81,2025-07-24 00:00:00
+Books,Customer_115,115,ORD-72778,Cash on Delivery,796.84,Fiction,2,Returned,1115.576,2025-01-10 00:00:00
+Books,Customer_118,118,ORD-96061,PayPal,247.82,Science,5,Processing,1239.1,2025-05-31 00:00:00
+Books,Customer_124,124,ORD-46136,PayPal,,Comics,5,Cancelled,,2025-05-31 00:00:00
+Books,Customer_125,125,ORD-23202,PayPal,765.69,Comics,4,Shipped,3062.76,2025-02-09 00:00:00
+Books,Customer_129,129,ORD-48863,Bank Transfer,736.71,Science,4,Returned,2946.84,2025-06-22 00:00:00
+Books,Customer_140,140,ORD-67096,Credit Card,588.98,Fiction,4,Returned,2355.92,2025-02-26 00:00:00
+Books,Customer_141,141,ORD-45059,Cash on Delivery,546.04,Fiction,3,Returned,1638.12,2025-02-13 00:00:00
+Books,Customer_149,149,ORD-95911,Bank Transfer,896.38,Comics,5,Cancelled,4481.9,2025-06-29 00:00:00
+Books,Customer_151,151,ORD-56552,PayPal,457.16,Comics,2,Processing,640.024,2025-07-01 00:00:00
+Books,Customer_160,160,ORD-96037,Cash on Delivery,242.52,Science,5,Returned,1212.6,2025-01-03 00:00:00
+Books,Customer_161,161,ORD-27653,Bank Transfer,209.32,Science,4,Shipped,837.28,2024-12-15 00:00:00
+Books,Customer_168,168,ORD-53430,PayPal,141.49,Biography,2,Cancelled,282.98,2025-11-04 00:00:00
+Books,Customer_172,172,ORD-48008,Bank Transfer,942.76,Comics,2,Returned,1885.52,2024-11-18 00:00:00
+Books,Customer_176,176,ORD-95794,Cash on Delivery,530.52,Comics,5,Shipped,2652.6,2025-07-22 00:00:00
+Books,Customer_191,191,ORD-41810,Cash on Delivery,881.02,Fiction,2,Returned,1762.04,2025-07-18 00:00:00
+Books,Customer_195,195,ORD-82876,Cash on Delivery,817.46,Biography,5,Returned,4087.3,2025-06-19 00:00:00
+Clothing,Customer_112,112,ORD-80867,Bank Transfer,752.13,Shoes,4,Delivered,3008.52,2025-03-02 00:00:00
+Clothing,Customer_126,126,ORD-11261,Bank Transfer,836.8,Shoes,4,Cancelled,3347.2,2025-05-18 00:00:00
+Clothing,Customer_134,134,ORD-16585,PayPal,591.53,T-shirt,-5,Shipped,-2957.65,2025-10-04 00:00:00
+Clothing,Customer_142,142,ORD-69018,Credit Card,645.26,Shoes,5,Shipped,2258.41,2025-10-30 00:00:00
+Clothing,Customer_142,142,ORD-69018,Credit Card,645.26,Shoes,5,Shipped,3226.3,2025-10-30 00:00:00
+Clothing,Customer_143,143,ORD-14329,Bank Transfer,826.77,T-shirt,5,Cancelled,4133.85,2025-07-11 00:00:00
+Clothing,Customer_147,147,ORD-80707,Cash on Delivery,596.15,Jacket,4,Shipped,2384.6,2025-05-01 00:00:00
+Clothing,Customer_155,155,ORD-20182,PayPal,40.95,Shoes,1,Returned,40.95,2025-05-01 00:00:00
+Clothing,Customer_156,156,ORD-34679,Bank Transfer,,Jeans,2,Shipped,,2024-11-28 00:00:00
+Clothing,Customer_157,157,ORD-34407,Bank Transfer,275.1,Jacket,4,Processing,1100.4,2025-11-06 00:00:00
+Clothing,Customer_165,165,ORD-55695,Credit Card,443.13,Shoes,2,Delivered,886.26,2024-11-08 00:00:00
+Clothing,Customer_170,170,ORD-21530,Bank Transfer,741.63,Jeans,5,Processing,3708.15,2025-10-03 00:00:00
+Clothing,Customer_171,171,ORD-99790,PayPal,688.68,Shoes,3,Processing,2066.04,2024-12-06 00:00:00
+Clothing,Customer_183,183,ORD-20916,Cash on Delivery,,Shoes,5,Returned,,2025-03-10 00:00:00
+Clothing,Customer_192,192,ORD-35144,Credit Card,203.63,Jacket,,Returned,,
+Electronics,Customer_101,101,ORD-35783,PayPal,,Smartphone,2,Processing,,2025-07-05 00:00:00
+Electronics,Customer_114,114,ORD-77417,Cash on Delivery,413.13,Smartphone,2,Shipped,826.26,2023-01-05 00:00:00
+Electronics,Customer_117,117,ORD-72751,Cash on Delivery,10000,Blender,-2,Processing,-20000,2025-02-12 00:00:00
+Electronics,Customer_120,120,ORD-14659,Credit Card,300,Yoga Mat,5,Cancelled,,2025-06-13 00:00:00
+Electronics,Customer_123,123,ORD-11314,Cash on Delivery,615.91,Vacuum,3,Cancelled,1847.73,2025-10-06 00:00:00
+Electronics,Customer_128,128,ORD-12270,Bank Transfer,898.69,Lamp,3,Delivered,2696.07,2024-11-10 00:00:00
+Electronics,Customer_132,132,ORD-40186,PayPal,266.7,Yoga Mat,1,Delivered,266.7,2025-04-02 00:00:00
+Electronics,Customer_135,135,ORD-33656,Cash on Delivery,446.19,Smartwatch,4,Cancelled,1784.76,2025-02-09 00:00:00
+Electronics,Customer_139,139,ORD-38418,Credit Card,681.38,Smartphone,2,Cancelled,1362.76,2025-02-09 00:00:00
+Electronics,Customer_145,145,ORD-75314,Bank Transfer,860.99,Laptop,2,Returned,1721.98,2023-05-01 00:00:00
+Electronics,Customer_146,146,ORD-32755,Bank Transfer,705.42,Basketball,2,Processing,1410.84,2025-07-09 00:00:00
+Electronics,Customer_158,158,ORD-35817,Cash on Delivery,933.58,Smartwatch,1,Shipped,933.58,2025-04-05 00:00:00
+Electronics,Customer_163,163,ORD-24378,Cash on Delivery,235.26,Smartwatch,3,Shipped,705.78,2023-01-05 00:00:00
+Electronics,Customer_166,166,ORD-97756,Cash on Delivery,569.38,T-shirt,2,Shipped,1138.76,2025-07-03 00:00:00
+Electronics,Customer_174,174,ORD-16766,Credit Card,187.48,Microwave,4,Returned,749.92,2025-09-20 00:00:00
+Electronics,Customer_175,175,ORD-56651,Credit Card,111.36,Headphones,1,Processing,77.952,2025-02-24 00:00:00
+Electronics,Customer_175,175,ORD-56651,Credit Card,111.36,Headphones,1,Processing,111.36,2025-02-24 00:00:00
+Electronics,Customer_177,177,ORD-64136,Bank Transfer,69.48,Laptop,1,Returned,69.48,2025-07-28 00:00:00
+Electronics,Customer_186,186,ORD-90569,Bank Transfer,365.34,Laptop,1,Delivered,365.34,2025-10-06 00:00:00
+Electronics,Customer_187,187,ORD-41292,Bank Transfer,882.96,Smartphone,3,Returned,2648.88,2024-11-19 00:00:00
+Home,Customer_100,100,ORD-41285,Cash on Delivery,38,Blender,3,Shipped,114,2024-11-22 00:00:00
+Home,Customer_106,106,ORD-25885,Bank Transfer,978.63,Blender,,Processing,,2025-02-02 00:00:00
+Home,Customer_116,116,ORD-63660,Cash on Delivery,,Microwave,4,Processing,,2025-10-30 00:00:00
+Home,Customer_122,122,ORD-21443,PayPal,556.93,Microwave,2,Shipped,1113.86,2025-05-16 00:00:00
+Home,Customer_127,127,ORD-65482,Bank Transfer,336.02,Blender,5,Returned,1680.1,2025-05-12 00:00:00
+Home,Customer_131,131,ORD-91396,PayPal,616.63,Lamp,5,Shipped,3083.15,2025-06-11 00:00:00
+Home,Customer_137,137,ORD-91254,Cash on Delivery,-100,Vacuum,3,Delivered,-300,2025-02-23 00:00:00
+Home,Customer_138,138,ORD-34319,PayPal,531.06,Lamp,1,Processing,531.06,2025-08-09 00:00:00
+Home,Customer_152,152,ORD-72869,PayPal,233.11,Lamp,3,Returned,699.33,2025-09-22 00:00:00
+Home,Customer_154,154,ORD-95990,Cash on Delivery,789.64,Blender,5,Cancelled,3948.2,2025-02-21 00:00:00
+Home,Customer_159,159,ORD-98162,PayPal,163.16,Microwave,3,Shipped,489.48,2025-07-28 00:00:00
+Home,Customer_162,162,ORD-27743,Credit Card,155.76,Blender,2,Returned,311.52,2025-05-19 00:00:00
+Home,Customer_173,173,ORD-42171,Credit Card,351.89,Lamp,5,Shipped,1759.45,2025-10-11 00:00:00
+Home,Customer_188,188,ORD-58590,Cash on Delivery,504.05,Microwave,5,Shipped,2520.25,2024-11-19 00:00:00
+Home,Customer_189,189,ORD-30627,Cash on Delivery,814.68,Lamp,1,Returned,814.68,2025-08-14 00:00:00
+Home,Customer_190,190,ORD-38469,Bank Transfer,920.37,Vacuum,1,Processing,920.37,2025-06-29 00:00:00
+Home,Customer_194,194,ORD-69764,Cash on Delivery,944.54,Lamp,5,Returned,4722.7,2025-02-10 00:00:00
+Home,Customer_196,196,ORD-78384,PayPal,,Vacuum,,Delivered,,2024-12-23 00:00:00
+Home,Customer_197,197,ORD-79139,PayPal,160.16,Blender,1,Cancelled,160.16,2025-06-23 00:00:00
+Home,Customer_199,199,ORD-82922,Credit Card,372.28,Blender,5,Shipped,1861.4,2025-01-22 00:00:00
+Nan,Customer_133,133,ORD-68182,Credit Card,343.24,Biography,5,Shipped,1716.2,2024-12-05 00:00:00
+Nan,Customer_136,136,ORD-20985,Credit Card,696.71,Headphones,1,Delivered,696.71,2025-06-12 00:00:00
+Nan,Customer_180,180,ORD-86629,Credit Card,418.38,Laptop,2,Processing,836.76,2025-03-26 00:00:00
+Nan,Customer_181,181,ORD-54481,Cash on Delivery,266.48,Smartphone,1,Cancelled,266.48,2024-12-29 00:00:00
+Nan,Customer_182,182,ORD-79672,PayPal,538.35,Shoes,4,Processing,2153.4,2025-08-03 00:00:00
+Nan,Customer_184,184,ORD-67799,Bank Transfer,101.19,Jeans,4,Processing,404.76,2025-02-15 00:00:00
+Nan,Customer_193,193,ORD-42475,PayPal,522.02,Basketball,,Shipped,,2025-06-06 00:00:00
+Nan,Customer_198,198,ORD-14608,Cash on Delivery,497.01,Vacuum,2,Shipped,994.02,2025-07-27 00:00:00
+Sports,Customer_102,102,ORD-84355,PayPal,389.05,Tennis Racket,1,Delivered,389.05,2024-12-23 00:00:00
+Sports,Customer_105,105,ORD-22442,Cash on Delivery,122.06,Tennis Racket,3,Cancelled,366.18,2024-11-20 00:00:00
+Sports,Customer_109,109,ORD-18512,Credit Card,168.34,Tennis Racket,5,Shipped,841.7,2025-05-03 00:00:00
+Sports,Customer_110,110,ORD-61020,Cash on Delivery,400,Basketball,5,Cancelled,,2025-09-26 00:00:00
+Sports,Customer_119,119,ORD-76016,Cash on Delivery,438.19,Basketball,4,Processing,1752.76,2024-12-19 00:00:00
+Sports,Customer_121,121,ORD-80067,Credit Card,523.01,Basketball,4,Delivered,2092.04,2025-10-11 00:00:00
+Sports,Customer_130,130,ORD-34007,Bank Transfer,,Tennis Racket,2,Processing,,2025-08-15 00:00:00
+Sports,Customer_144,144,ORD-89452,Bank Transfer,849.07,Football,5,Processing,4245.35,2025-01-27 00:00:00
+Sports,Customer_148,148,ORD-38423,Cash on Delivery,660.98,Tennis Racket,1,Returned,660.98,2025-03-13 00:00:00
+Sports,Customer_150,150,ORD-76902,Credit Card,206.19,Yoga Mat,1,Returned,206.19,2024-11-27 00:00:00
+Sports,Customer_153,153,ORD-29721,Cash on Delivery,278.9,Yoga Mat,4,Processing,1115.6,2025-07-16 00:00:00
+Sports,Customer_164,164,ORD-23010,Credit Card,587.64,Tennis Racket,,Returned,,2025-02-09 00:00:00
+Sports,Customer_167,167,ORD-30329,Cash on Delivery,593.93,Basketball,,Processing,,2025-08-07 00:00:00
+Sports,Customer_169,169,ORD-75539,Credit Card,582.13,Basketball,1,Returned,582.13,2025-08-12 00:00:00
+Sports,Customer_178,178,ORD-89906,PayPal,472.14,Tennis Racket,3,Returned,1416.42,2025-09-18 00:00:00
+Sports,Customer_179,179,ORD-99328,PayPal,868.67,Yoga Mat,3,Delivered,2606.01,2025-09-03 00:00:00
+Sports,Customer_185,185,ORD-57123,Cash on Delivery,730.92,Football,2,Cancelled,1023.288,2025-08-14 00:00:00
